@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1490" height="1024" viewBox="0 0 1490 1024" role="img" aria-labelledby="title desc">
+<title id="title">Greyhaven warehouse layout refinement</title>
+<desc id="desc">North-up plan showing frozen routes, illustrative bank envelopes, three unchanged warehouse footprints, shallow loading courts and freight handoff directions.</desc>
+<defs>
+  <clipPath id="map"><rect x="42" y="128" width="926.25" height="832.0"/></clipPath>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-2,2 L2,-2 M0,7 L7,0 M5,9 L9,5" stroke="#945d49" opacity=".52" stroke-width="1"/></pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 Z" fill="#805229"/></marker>
+</defs>
+<style>
+text { fill:#2e302a; font: 16px 'DejaVu Sans', sans-serif; }
+.title { font: bold 36px 'DejaVu Serif', serif; }
+.heading { font: bold 22px 'DejaVu Serif', serif; }
+.note { fill:#655e50; }
+.map-label { font-weight:bold; paint-order:stroke; stroke:#eee7d3; stroke-width:4px; stroke-linejoin:round; }
+.number { fill:#fff8e8; font-weight:bold; text-anchor:middle; dominant-baseline:middle; }
+</style>
+<rect width="1490" height="1024" fill="#f7efde"/>
+<rect x="42" y="128" width="926.25" height="832.0" fill="#eee7d3" stroke="#8a7964"/>
+<g clip-path="url(#map)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<polyline points="42.000,864.667 356.167,707.583" stroke="#24746d" stroke-opacity=".14" stroke-width="84.5"/>
+<polyline points="42.000,864.667 356.167,707.583" stroke="#24746d" stroke-opacity=".20" stroke-width="58.5"/>
+<polyline points="356.167,707.583 627.000,653.417" stroke="#24746d" stroke-opacity=".14" stroke-width="84.5"/>
+<polyline points="356.167,707.583 627.000,653.417" stroke="#24746d" stroke-opacity=".20" stroke-width="58.5"/>
+<polyline points="627.000,653.417 918.984,960.000" stroke="#24746d" stroke-opacity=".14" stroke-width="84.5"/>
+<polyline points="627.000,653.417 918.984,960.000" stroke="#24746d" stroke-opacity=".20" stroke-width="58.5"/>
+<polyline points="506.630,128.000 572.833,247.167" stroke="#506f82" stroke-opacity=".14" stroke-width="143.0"/>
+<polyline points="506.630,128.000 572.833,247.167" stroke="#506f82" stroke-opacity=".20" stroke-width="84.5"/>
+<polyline points="572.833,247.167 968.250,570.689" stroke="#506f82" stroke-opacity=".14" stroke-width="143.0"/>
+<polyline points="572.833,247.167 968.250,570.689" stroke="#506f82" stroke-opacity=".20" stroke-width="84.5"/>
+<polyline points="42.000,366.333 302.000,870.083" stroke="#594537" stroke-opacity=".14" stroke-width="71.5"/>
+<polyline points="42.000,366.333 302.000,870.083" stroke="#594537" stroke-opacity=".20" stroke-width="45.5"/>
+<polyline points="302.000,870.083 708.250,599.250" stroke="#594537" stroke-opacity=".14" stroke-width="71.5"/>
+<polyline points="302.000,870.083 708.250,599.250" stroke="#594537" stroke-opacity=".20" stroke-width="45.5"/>
+<polyline points="708.250,599.250 968.250,749.776" stroke="#594537" stroke-opacity=".14" stroke-width="71.5"/>
+<polyline points="708.250,599.250 968.250,749.776" stroke="#594537" stroke-opacity=".20" stroke-width="45.5"/>
+<polyline points="140.614,960.000 330.786,128.000" stroke="#827967" stroke-width="2" stroke-dasharray="6 6"/>
+<polyline points="42.000,864.667 356.167,707.583" stroke="#24746d" stroke-width="3"/>
+<polyline points="356.167,707.583 627.000,653.417" stroke="#24746d" stroke-width="3"/>
+<polyline points="627.000,653.417 918.984,960.000" stroke="#24746d" stroke-width="3"/>
+<polyline points="506.630,128.000 572.833,247.167" stroke="#506f82" stroke-width="3"/>
+<polyline points="572.833,247.167 968.250,570.689" stroke="#506f82" stroke-width="3"/>
+<polyline points="42.000,366.333 302.000,870.083" stroke="#594537" stroke-width="3"/>
+<polyline points="302.000,870.083 708.250,599.250" stroke="#594537" stroke-width="3"/>
+<polyline points="708.250,599.250 968.250,749.776" stroke="#594537" stroke-width="3"/>
+<polyline points="205.310,692.516 290.357,830.984" stroke="#f7efde" stroke-width="11"/>
+<polyline points="205.310,692.516 290.357,830.984" stroke="#925027" stroke-width="6"/>
+<polygon points="484.476,640.358 541.263,602.500 562.896,634.950 506.109,672.808" fill="url(#hatch)" stroke="#945d49" stroke-dasharray="3 3"/>
+<polygon points="437.604,570.050 494.391,532.192 516.024,564.642 459.237,602.500" fill="#dcc089" stroke="#806639" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="453.829,606.105 521.433,561.036 546.671,598.895 479.067,643.964" fill="#a65d39" stroke="#713f2a" stroke-width="2"/>
+<polygon points="453.829,606.105 521.433,561.036 546.671,598.895 479.067,643.964" fill="url(#hatch)"/>
+<polyline points="485.107,579.785 471.045,558.693" stroke="#805229" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="500.2" y="602.5" class="number">1</text>
+<polygon points="581.976,575.358 638.763,537.500 660.396,569.950 603.609,607.808" fill="#dcc089" stroke="#806639" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="551.329,541.105 618.933,496.036 644.171,533.895 576.567,578.964" fill="#a65d39" stroke="#713f2a" stroke-width="2"/>
+<polyline points="612.893,560.215 626.955,581.307" stroke="#805229" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="597.8" y="537.5" class="number">2</text>
+<polygon points="679.476,510.358 736.263,472.500 757.896,504.950 701.109,542.808" fill="#dcc089" stroke="#806639" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="648.829,476.105 716.433,431.036 741.671,468.895 674.067,513.964" fill="#a65d39" stroke="#713f2a" stroke-width="2"/>
+<polygon points="648.829,476.105 716.433,431.036 741.671,468.895 674.067,513.964" fill="url(#hatch)"/>
+<polyline points="710.393,495.215 724.455,516.307" stroke="#805229" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="695.2" y="472.5" class="number">3</text>
+<polyline points="475.011,564.642 523.686,532.192 575.245,609.531 624.070,576.981 721.570,511.981" stroke="#805229" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<polyline points="624.070,576.981 625.067,602.969" stroke="#805229" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#arrow)"/>
+<text x="632.1" y="620.0" class="map-label">C</text>
+<polyline points="721.570,511.981 717.042,541.652" stroke="#805229" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#arrow)"/>
+<text x="724.0" y="558.7" class="map-label">R</text>
+</g>
+<circle cx="627.0" cy="518.0" r="4.5" fill="#322f27" stroke="#f7efde" stroke-width="1.5"/>
+<path d="M627.0,518.0 l-72.60000000000001,-36.19" stroke="#746853" fill="none"/>
+<text x="517.0" y="471.0" class="map-label">Greyhaven</text>
+<circle cx="627.0" cy="653.416645" r="4.5" fill="#322f27" stroke="#f7efde" stroke-width="1.5"/>
+<path d="M627.0,653.416645 l-58.080000000000005,21.560000000000002" stroke="#746853" fill="none"/>
+<text x="539.0" y="681.4" class="map-label">Basin</text>
+<circle cx="708.2499674999999" cy="599.25" r="4.5" fill="#322f27" stroke="#f7efde" stroke-width="1.5"/>
+<text x="719.2" y="605.2" class="map-label">Station</text>
+<circle cx="572.8332899999999" cy="664.25" r="4.5" fill="#322f27" stroke="#f7efde" stroke-width="1.5"/>
+<path d="M572.8332899999999,664.25 l-67.32000000000001,43.89" stroke="#746853" fill="none"/>
+<text x="470.8" y="721.2" class="map-label">Lock marker</text>
+<circle cx="572.8332899999999" cy="247.16664500000002" r="4.5" fill="#322f27" stroke="#f7efde" stroke-width="1.5"/>
+<text x="584.8" y="237.2" class="map-label">Calder River</text>
+<text x="207.8" y="748.8" class="map-label">B1</text>
+<text x="57.0" y="158.0" class="map-label">N ↑</text>
+<text x="42.0" y="55.0" class="title">Greyhaven | Warehouse layout</text>
+<text x="43.0" y="87.0" class="note">Phase 2.1.2  /  North-up plan  /  Owner review</text>
+<text x="1000.0" y="151.0" class="heading">Map key</text>
+<path d="M1000,179 h32" stroke="#24746d" stroke-width="4" />
+<text x="1043.0" y="184.0" class="small">Lower Calder Cut centerline</text>
+<path d="M1000,212 h32" stroke="#506f82" stroke-width="4" />
+<text x="1043.0" y="217.0" class="small">Calder River centerline</text>
+<path d="M1000,245 h32" stroke="#594537" stroke-width="4" />
+<text x="1043.0" y="250.0" class="small">Basin Trunk Railway centerline</text>
+<path d="M1000,278 h32" stroke="#925027" stroke-width="4" />
+<text x="1043.0" y="283.0" class="small">B1 source span</text>
+<path d="M1000,311 h32" stroke="#827967" stroke-width="4" stroke-dasharray="5 4"/>
+<text x="1043.0" y="316.0" class="small">District boundary</text>
+<path d="M1000,344 h32" stroke="#a65d39" stroke-width="4" />
+<text x="1043.0" y="349.0" class="small">Proposed footprint</text>
+<path d="M1000,377 h32" stroke="#bc965b" stroke-width="4" />
+<text x="1043.0" y="382.0" class="small">Proposed loading court</text>
+<path d="M1000,410 h32" stroke="#805229" stroke-width="4" stroke-dasharray="5 4"/>
+<text x="1043.0" y="415.0" class="small">Cart movement concept</text>
+<text x="1000.0" y="465.0" class="heading">Illustrative zones</text>
+<text x="1000.0" y="499.0" class="small">Canal  0.45 / 0.65</text>
+<text x="1000.0" y="525.0" class="small">River  0.65 / 1.10</text>
+<text x="1000.0" y="551.0" class="small">Rail  0.35 / 0.55</text>
+<text x="1000.0" y="577.0" class="small">Distances outward from the centerline.</text>
+<text x="1000.0" y="603.0" class="small">Darker inner zone / lighter wider scenario.</text>
+<text x="1000.0" y="629.0" class="small">Hatching flags rejected or width-sensitive areas.</text>
+<text x="1000.0" y="655.0" class="small">Plain ground is candidate land; grade is unknown.</text>
+<text x="1000.0" y="707.0" class="heading">Warehouse review</text>
+<text x="1000.0" y="741.0" class="small">1  West — ADJUST to landward court</text>
+<text x="1000.0" y="768.0" class="small">2  Middle — APPROVE reference placement</text>
+<text x="1000.0" y="795.0" class="small">3  East — HOLD for river setback</text>
+<text x="1000.0" y="822.0" class="small">C → basin / R → station (handoff directions).</text>
+<text x="1000.0" y="849.0" class="small">Short arrows end before mapped infrastructure.</text>
+<text x="43.0" y="992.0" class="note">Frozen geography v1.0.0  •  Plan scale: 65 px per scene unit  •  Provisional zones carry no engineering dimensions</text>
+</svg>

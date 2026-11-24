@@ -1,0 +1,875 @@
+{
+  "baseline_id": "calder-marches-geography-v1.0.0",
+  "crop_bounds_uv": [
+    0.74,
+    0.54,
+    0.835,
+    0.668
+  ],
+  "transform": {
+    "origin_uv": [
+      0.7875,
+      0.604
+    ],
+    "scale_xz": [
+      150,
+      100
+    ],
+    "axes": [
+      "east",
+      "south"
+    ],
+    "units": "scene units",
+    "local_bounds_xz": [
+      [
+        -7.125,
+        -6.4
+      ],
+      [
+        7.125,
+        6.4
+      ]
+    ]
+  },
+  "geography": {
+    "points": {
+      "greyhaven": {
+        "source": {
+          "type": "settlement",
+          "id": "greyhaven",
+          "display_name": "Greyhaven",
+          "region_id": "eastern-canal-district",
+          "position": {
+            "x": 0.8,
+            "y": 0.6
+          },
+          "station_id": "station-greyhaven",
+          "primary_industry_id": "greyhaven-warehouses",
+          "label_id": "label-city-greyhaven"
+        },
+        "local_xz": [
+          1.875,
+          -0.4
+        ]
+      },
+      "greyhaven-warehouses": {
+        "source": {
+          "type": "industrial-district",
+          "id": "greyhaven-warehouses",
+          "city_id": "greyhaven",
+          "display_name": "Warehouse district",
+          "position": {
+            "x": 0.8,
+            "y": 0.6
+          },
+          "coincident_city_anchor": true
+        },
+        "local_xz": [
+          1.875,
+          -0.4
+        ]
+      },
+      "label-city-greyhaven": {
+        "source": {
+          "type": "map-label",
+          "id": "label-city-greyhaven",
+          "text": "Greyhaven",
+          "target_id": "greyhaven",
+          "position": {
+            "x": 0.81388889,
+            "y": 0.55416667
+          },
+          "font_size": 25,
+          "layer": "settlement-label"
+        },
+        "local_xz": [
+          3.9583335,
+          -4.983333
+        ]
+      },
+      "node-settlement-greyhaven": {
+        "source": {
+          "id": "node-settlement-greyhaven",
+          "kind": "settlement",
+          "position": {
+            "x": 0.8,
+            "y": 0.6
+          },
+          "type": "node"
+        },
+        "local_xz": [
+          1.875,
+          -0.4
+        ]
+      },
+      "node-canal-greyhaven-basin": {
+        "source": {
+          "type": "node",
+          "id": "node-canal-greyhaven-basin",
+          "kind": "canal-access",
+          "near_settlement": "node-settlement-greyhaven",
+          "position": {
+            "x": 0.8,
+            "y": 0.62083333
+          }
+        },
+        "local_xz": [
+          1.875,
+          1.683333
+        ]
+      },
+      "node-rail-station-greyhaven": {
+        "source": {
+          "type": "node",
+          "id": "node-rail-station-greyhaven",
+          "kind": "rail-station",
+          "near_settlement": "node-settlement-greyhaven",
+          "position": {
+            "x": 0.80833333,
+            "y": 0.6125
+          }
+        },
+        "local_xz": [
+          3.1249995,
+          0.85
+        ]
+      },
+      "node-river-reach-greyhaven": {
+        "source": {
+          "id": "node-river-reach-greyhaven",
+          "kind": "river-reach",
+          "near_settlement": "node-settlement-greyhaven",
+          "position": {
+            "x": 0.79444444,
+            "y": 0.55833333
+          },
+          "type": "node"
+        },
+        "local_xz": [
+          1.041666,
+          -4.566667
+        ]
+      },
+      "basin-greyhaven": {
+        "source": {
+          "id": "basin-greyhaven",
+          "at_settlement": "greyhaven",
+          "node_id": "node-canal-greyhaven-basin",
+          "type": "canal-basin",
+          "position": {
+            "x": 0.8,
+            "y": 0.62083333
+          }
+        },
+        "local_xz": [
+          1.875,
+          1.683333
+        ]
+      },
+      "station-greyhaven": {
+        "source": {
+          "id": "station-greyhaven",
+          "at_settlement": "greyhaven",
+          "node_id": "node-rail-station-greyhaven",
+          "type": "station",
+          "position": {
+            "x": 0.80833333,
+            "y": 0.6125
+          }
+        },
+        "local_xz": [
+          3.1249995,
+          0.85
+        ]
+      },
+      "lock-greyhaven-control": {
+        "source": {
+          "id": "lock-greyhaven-control",
+          "on_segment": "canal-lower-calder-02",
+          "position_description": "Immediately east of Greyhaven warehouse basin",
+          "level_direction": "controls lower cut level",
+          "type": "lock",
+          "position": {
+            "x": 0.79444444,
+            "y": 0.6225
+          }
+        },
+        "local_xz": [
+          1.041666,
+          1.85
+        ]
+      },
+      "transfer-greyhaven": {
+        "source": {
+          "id": "transfer-greyhaven",
+          "at_settlement": "greyhaven",
+          "modes": [
+            "rail",
+            "canal"
+          ],
+          "kind": "quay-to-yard freight handling",
+          "through_vehicle_connection": false,
+          "node_id": "node-settlement-greyhaven",
+          "type": "freight-interchange",
+          "network_nodes": [
+            "node-canal-greyhaven-basin",
+            "node-rail-station-greyhaven"
+          ],
+          "position": {
+            "x": 0.8,
+            "y": 0.6
+          }
+        },
+        "local_xz": [
+          1.875,
+          -0.4
+        ]
+      }
+    },
+    "routes": {
+      "river-calder-05": {
+        "source": {
+          "id": "river-calder-05",
+          "corridor": "river-calder",
+          "directed": true,
+          "start_node": "junction-river-mere-calder",
+          "end_node": "node-river-reach-greyhaven",
+          "geometry": [
+            {
+              "x": 0.76666667,
+              "y": 0.48333333
+            },
+            {
+              "x": 0.79444444,
+              "y": 0.55833333
+            }
+          ],
+          "type": "segment",
+          "network_type": "river"
+        },
+        "source_nodes": {
+          "junction-river-mere-calder": {
+            "x": 0.76666667,
+            "y": 0.48333333
+          },
+          "node-river-reach-greyhaven": {
+            "x": 0.79444444,
+            "y": 0.55833333
+          }
+        },
+        "crop_edges": [
+          {
+            "source_edge_index": 0,
+            "uv": [
+              [
+                0.787654319679,
+                0.54
+              ],
+              [
+                0.79444444,
+                0.55833333
+              ]
+            ],
+            "local_xz": [
+              [
+                0.0231479519,
+                -6.4
+              ],
+              [
+                1.041666,
+                -4.566667
+              ]
+            ]
+          }
+        ]
+      },
+      "river-calder-06": {
+        "source": {
+          "id": "river-calder-06",
+          "corridor": "river-calder",
+          "directed": true,
+          "start_node": "node-river-reach-greyhaven",
+          "end_node": "node-river-estuary-rivermouth",
+          "geometry": [
+            {
+              "x": 0.79444444,
+              "y": 0.55833333
+            },
+            {
+              "x": 0.85555556,
+              "y": 0.63333333
+            },
+            {
+              "x": 0.92222222,
+              "y": 0.6625
+            },
+            {
+              "x": 0.98333333,
+              "y": 0.69583333
+            }
+          ],
+          "type": "segment",
+          "network_type": "river"
+        },
+        "source_nodes": {
+          "node-river-reach-greyhaven": {
+            "x": 0.79444444,
+            "y": 0.55833333
+          },
+          "node-river-estuary-rivermouth": {
+            "x": 0.98333333,
+            "y": 0.69583333
+          }
+        },
+        "crop_edges": [
+          {
+            "source_edge_index": 0,
+            "uv": [
+              [
+                0.79444444,
+                0.55833333
+              ],
+              [
+                0.835,
+                0.608106055488
+              ]
+            ],
+            "local_xz": [
+              [
+                1.041666,
+                -4.566667
+              ],
+              [
+                7.125,
+                0.4106055488
+              ]
+            ]
+          }
+        ]
+      },
+      "canal-lower-calder-01": {
+        "source": {
+          "id": "canal-lower-calder-01",
+          "corridor": "canal-lower-calder",
+          "directed": false,
+          "start_node": "node-junction-canal-ironhaven-basin",
+          "end_node": "node-canal-greyhaven-basin",
+          "geometry": [
+            {
+              "x": 0.53888889,
+              "y": 0.58333333
+            },
+            {
+              "x": 0.61666667,
+              "y": 0.6375
+            },
+            {
+              "x": 0.72222222,
+              "y": 0.66666667
+            },
+            {
+              "x": 0.77222222,
+              "y": 0.62916667
+            },
+            {
+              "x": 0.8,
+              "y": 0.62083333
+            }
+          ],
+          "type": "segment",
+          "network_type": "canal"
+        },
+        "source_nodes": {
+          "node-junction-canal-ironhaven-basin": {
+            "x": 0.53888889,
+            "y": 0.58333333
+          },
+          "node-canal-greyhaven-basin": {
+            "x": 0.8,
+            "y": 0.62083333
+          }
+        },
+        "crop_edges": [
+          {
+            "source_edge_index": 2,
+            "uv": [
+              [
+                0.74,
+                0.653333335
+              ],
+              [
+                0.77222222,
+                0.62916667
+              ]
+            ],
+            "local_xz": [
+              [
+                -7.125,
+                4.9333335
+              ],
+              [
+                -2.291667,
+                2.516667
+              ]
+            ]
+          },
+          {
+            "source_edge_index": 3,
+            "uv": [
+              [
+                0.77222222,
+                0.62916667
+              ],
+              [
+                0.8,
+                0.62083333
+              ]
+            ],
+            "local_xz": [
+              [
+                -2.291667,
+                2.516667
+              ],
+              [
+                1.875,
+                1.683333
+              ]
+            ]
+          }
+        ]
+      },
+      "canal-lower-calder-02": {
+        "source": {
+          "id": "canal-lower-calder-02",
+          "corridor": "canal-lower-calder",
+          "directed": false,
+          "start_node": "node-canal-greyhaven-basin",
+          "end_node": "node-canal-rivermouth-dock",
+          "geometry": [
+            {
+              "x": 0.8,
+              "y": 0.62083333
+            },
+            {
+              "x": 0.85555556,
+              "y": 0.70833333
+            },
+            {
+              "x": 0.92222222,
+              "y": 0.72083333
+            }
+          ],
+          "type": "segment",
+          "network_type": "canal"
+        },
+        "source_nodes": {
+          "node-canal-greyhaven-basin": {
+            "x": 0.8,
+            "y": 0.62083333
+          },
+          "node-canal-rivermouth-dock": {
+            "x": 0.92222222,
+            "y": 0.72083333
+          }
+        },
+        "crop_edges": [
+          {
+            "source_edge_index": 0,
+            "uv": [
+              [
+                0.8,
+                0.62083333
+              ],
+              [
+                0.829947094459,
+                0.668
+              ]
+            ],
+            "local_xz": [
+              [
+                1.875,
+                1.683333
+              ],
+              [
+                6.3670641688,
+                6.4
+              ]
+            ]
+          }
+        ]
+      },
+      "rail-basin-trunk-03": {
+        "source": {
+          "id": "rail-basin-trunk-03",
+          "corridor": "rail-basin-trunk",
+          "directed": false,
+          "start_node": "node-rail-station-copperfield",
+          "end_node": "node-rail-station-greyhaven",
+          "geometry": [
+            {
+              "x": 0.68333333,
+              "y": 0.45416667
+            },
+            {
+              "x": 0.72222222,
+              "y": 0.525
+            },
+            {
+              "x": 0.76666667,
+              "y": 0.65416667
+            },
+            {
+              "x": 0.80833333,
+              "y": 0.6125
+            }
+          ],
+          "type": "segment",
+          "network_type": "rail"
+        },
+        "source_nodes": {
+          "node-rail-station-copperfield": {
+            "x": 0.68333333,
+            "y": 0.45416667
+          },
+          "node-rail-station-greyhaven": {
+            "x": 0.80833333,
+            "y": 0.6125
+          }
+        },
+        "crop_edges": [
+          {
+            "source_edge_index": 1,
+            "uv": [
+              [
+                0.74,
+                0.576666668
+              ],
+              [
+                0.76666667,
+                0.65416667
+              ]
+            ],
+            "local_xz": [
+              [
+                -7.125,
+                -2.7333332
+              ],
+              [
+                -3.1249995,
+                5.016667
+              ]
+            ]
+          },
+          {
+            "source_edge_index": 2,
+            "uv": [
+              [
+                0.76666667,
+                0.65416667
+              ],
+              [
+                0.80833333,
+                0.6125
+              ]
+            ],
+            "local_xz": [
+              [
+                -3.1249995,
+                5.016667
+              ],
+              [
+                3.1249995,
+                0.85
+              ]
+            ]
+          }
+        ]
+      },
+      "rail-basin-trunk-04": {
+        "source": {
+          "id": "rail-basin-trunk-04",
+          "corridor": "rail-basin-trunk",
+          "directed": false,
+          "start_node": "node-rail-station-greyhaven",
+          "end_node": "node-rail-station-rivermouth",
+          "geometry": [
+            {
+              "x": 0.80833333,
+              "y": 0.6125
+            },
+            {
+              "x": 0.86111111,
+              "y": 0.65833333
+            },
+            {
+              "x": 0.92222222,
+              "y": 0.67916667
+            }
+          ],
+          "type": "segment",
+          "network_type": "rail"
+        },
+        "source_nodes": {
+          "node-rail-station-greyhaven": {
+            "x": 0.80833333,
+            "y": 0.6125
+          },
+          "node-rail-station-rivermouth": {
+            "x": 0.92222222,
+            "y": 0.67916667
+          }
+        },
+        "crop_edges": [
+          {
+            "source_edge_index": 0,
+            "uv": [
+              [
+                0.80833333,
+                0.6125
+              ],
+              [
+                0.835,
+                0.635657894972
+              ]
+            ],
+            "local_xz": [
+              [
+                3.1249995,
+                0.85
+              ],
+              [
+                7.125,
+                3.1657894972
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "b1": {
+      "source": {
+        "id": "bridge-greyhaven-rail",
+        "above": "rail-basin-trunk-03",
+        "below": "canal-lower-calder-01",
+        "position_description": "Western Greyhaven approach",
+        "transfer": false,
+        "drawing_code": "B1",
+        "spans": [
+          {
+            "id": "span-bridge-greyhaven-rail-01",
+            "drawing_code": "B1",
+            "position_description": "Western Greyhaven approach",
+            "structure_id": "bridge-greyhaven-rail",
+            "above": "rail-basin-trunk-03",
+            "below": "canal-lower-calder-01",
+            "physical_crossing": true,
+            "network_transfer": false,
+            "type": "physical-span",
+            "position": {
+              "x": 0.76111111,
+              "y": 0.6375
+            },
+            "orientation_radians": 1.02,
+            "geometry": [
+              {
+                "x": 0.75674973,
+                "y": 0.62684865
+              },
+              {
+                "x": 0.76547249,
+                "y": 0.64815135
+              }
+            ],
+            "label_position": {
+              "x": 0.77222222,
+              "y": 0.65
+            }
+          }
+        ],
+        "structure_kind": "bridge",
+        "network_junction": false,
+        "type": "crossing-structure",
+        "geometry_ref": [
+          "span-bridge-greyhaven-rail-01"
+        ],
+        "position": {
+          "x": 0.76111111,
+          "y": 0.6375
+        }
+      },
+      "local_anchor_xz": [
+        -3.9583335,
+        3.35
+      ],
+      "local_span_xz": [
+        [
+          -4.6125405,
+          2.284865
+        ],
+        [
+          -3.3041265,
+          4.415135
+        ]
+      ]
+    },
+    "region": {
+      "source": {
+        "type": "region",
+        "id": "eastern-canal-district",
+        "display_name": "Eastern Canal District",
+        "settlement_ids": [
+          "greyhaven",
+          "rivermouth"
+        ],
+        "geometry": [
+          {
+            "x": 0.66666667,
+            "y": 0.09166667
+          },
+          {
+            "x": 0.95555556,
+            "y": 0.275
+          },
+          {
+            "x": 0.98333333,
+            "y": 0.9
+          },
+          {
+            "x": 0.73888889,
+            "y": 0.79166667
+          },
+          {
+            "x": 0.73888889,
+            "y": 0.74166667
+          },
+          {
+            "x": 0.78333333,
+            "y": 0.45
+          },
+          {
+            "x": 0.64444444,
+            "y": 0.3
+          }
+        ],
+        "label_id": "label-region-eastern-canal-district"
+      },
+      "crop_boundary_edges": [
+        {
+          "source_edge_index": 4,
+          "uv": [
+            [
+              0.750114286083,
+              0.668
+            ],
+            [
+              0.769619045814,
+              0.54
+            ]
+          ],
+          "local_xz": [
+            [
+              -5.6078570875,
+              6.4
+            ],
+            [
+              -2.6821431279,
+              -6.4
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "warehouse_proposals": [
+    {
+      "id": "proposal-greyhaven-warehouse-west",
+      "uv": [
+        0.787,
+        0.613
+      ],
+      "local_xz": [
+        -0.075,
+        0.9
+      ],
+      "source_context_id": "greyhaven-warehouses",
+      "model_family": "greyhaven-warehouse",
+      "scale": 1,
+      "footprint_scene_units": [
+        1.25,
+        0.7
+      ],
+      "heading_degrees": -33.69,
+      "ground_elevation": null,
+      "owner_review_required": true,
+      "centerline_distances_scene_units": {
+        "river": 4.938082,
+        "canal": 1.150548,
+        "rail": 1.733438
+      }
+    },
+    {
+      "id": "proposal-greyhaven-warehouse-middle",
+      "uv": [
+        0.797,
+        0.603
+      ],
+      "local_xz": [
+        1.425,
+        -0.1
+      ],
+      "source_context_id": "greyhaven-warehouses",
+      "model_family": "greyhaven-warehouse",
+      "scale": 1,
+      "footprint_scene_units": [
+        1.25,
+        0.7
+      ],
+      "heading_degrees": -33.69,
+      "ground_elevation": null,
+      "owner_review_required": true,
+      "centerline_distances_scene_units": {
+        "river": 3.214268,
+        "canal": 1.836954,
+        "rail": 1.733438
+      }
+    },
+    {
+      "id": "proposal-greyhaven-warehouse-east",
+      "uv": [
+        0.807,
+        0.593
+      ],
+      "local_xz": [
+        2.925,
+        -1.1
+      ],
+      "source_context_id": "greyhaven-warehouses",
+      "model_family": "greyhaven-warehouse",
+      "scale": 1,
+      "footprint_scene_units": [
+        1.25,
+        0.7
+      ],
+      "heading_degrees": -33.69,
+      "ground_elevation": null,
+      "owner_review_required": true,
+      "centerline_distances_scene_units": {
+        "river": 1.490454,
+        "canal": 2.974801,
+        "rail": 1.96023
+      }
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "frozen_artifacts_verified": 19,
+    "clipped_routes": 6,
+    "owner_review_required": true
+  },
+  "assumptions": [
+    "The rectangular crop is a presentation boundary.",
+    "Provisional footprints are in scene units. Ground elevations, banks, easements, access and yard boundaries are unspecified.",
+    "Centerline distances are planar and cannot establish bank or track clearance.",
+    "B1 span geometry and the rail/canal intersection are distinct source features."
+  ]
+}
