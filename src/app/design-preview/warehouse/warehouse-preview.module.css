@@ -1,0 +1,25 @@
+.page {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 1.5rem clamp(.75rem, 3vw, 2rem);
+  color: #ebe2ce;
+}
+.page h1 {
+  margin: 0;
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(1.25rem, 4vw, 2rem);
+}
+.page p { margin: .45rem 0 1rem; }
+.controls { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .75rem; }
+.controls button {
+  border: 1px solid #a79673;
+  background: #25271e;
+  color: #f7eddb;
+  border-radius: .25rem;
+  padding: .45rem .7rem;
+  cursor: pointer;
+}
+.controls button[aria-pressed='true'] { background: #e3d6ba; color: #26231d; }
+.controls button:focus-visible { outline: 2px solid #f1c77b; outline-offset: 2px; }
+.stage { height: min(65vh, 39rem); min-height: 18rem; border: 1px solid #a79673; }
+.metrics { display: block; margin-top: .6rem; }

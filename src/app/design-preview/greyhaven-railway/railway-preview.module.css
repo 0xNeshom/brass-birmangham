@@ -1,0 +1,28 @@
+.stage {
+  position: relative;
+  overflow: hidden;
+}
+
+.holdLabel {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  transform: translate(-50%, 10px);
+  padding: .18rem .42rem;
+  border: 1px solid #bf863e;
+  border-radius: .25rem;
+  background: #302517;
+  color: #ffe1ac;
+  font: 600 .75rem/1.2 Barlow, system-ui, sans-serif;
+  white-space: nowrap;
+}
+
+.holdLabel::after {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  width: 1px;
+  height: 10px;
+  background: #bf863e;
+  content: '';
+}
